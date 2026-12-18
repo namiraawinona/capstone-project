@@ -1,0 +1,57 @@
+{
+    "accuracy": 1.0,
+    "classes": [
+        "BILLING_SUSPENSION",
+        "CONGESTION_SLOW",
+        "GENERAL_INQUIRY",
+        "OPTICAL_FAULT",
+        "ROUTER_SYSTEM_HANG"
+    ],
+    "num_samples": 519,
+    "vectorizer_vocab_size": 1611,
+    "classification_report": {
+        "BILLING_SUSPENSION": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 19.0
+        },
+        "CONGESTION_SLOW": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 20.0
+        },
+        "GENERAL_INQUIRY": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 20.0
+        },
+        "OPTICAL_FAULT": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 25.0
+        },
+        "ROUTER_SYSTEM_HANG": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 20.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 104.0
+        },
+        "weighted avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 104.0
+        }
+    }
+}
